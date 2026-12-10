@@ -619,8 +619,7 @@ sudo dnscrypt_manager
 
 ### 💎 Криптовалюта | Cryptocurrency
 
-**TON Space**  
-`UQBh0Cgy5um8oChpXBl8O0NbTwyj1tVXH6RO07c9b3rCD4kf`
+**BNB Smart Chain (BSC)** — `0x135686e9e91f3700afc1581852fF09090a7b34B9`
 
 ### 💳 Фиатные платежи | Fiat Payments
 
